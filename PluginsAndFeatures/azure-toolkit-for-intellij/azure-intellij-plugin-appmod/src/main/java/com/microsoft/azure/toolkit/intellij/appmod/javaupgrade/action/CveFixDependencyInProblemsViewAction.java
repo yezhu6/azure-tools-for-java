@@ -93,7 +93,6 @@ public class CveFixDependencyInProblemsViewAction extends AnAction implements Du
             }
             e.getPresentation().setEnabledAndVisible(true);
             AppModUtils.logTelemetryEvent("showCveFixDependencyInProblemsViewAction", Map.of("appmodPluginInstalled", String.valueOf(AppModPluginInstaller.isAppModPluginInstalled())));
-            //  e.getPresentation().setText(SCAN_AND_RESOLVE_CVES_WITH_COPILOT_DISPLAY_NAME);
             if (!AppModPluginInstaller.isAppModPluginInstalled()) {
                 e.getPresentation().setText(e.getPresentation().getText() + AppModPluginInstaller.TO_INSTALL_APP_MODE_PLUGIN);
             }
